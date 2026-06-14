@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東京の天気</title>
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">東京の今日の天気</h1>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>取得中...</p>
+    </div>
+
+    <div id="weather-card" class="card" hidden>
+      <div class="weather-icon" id="weather-icon"></div>
+      <p class="description" id="description"></p>
+      <p class="temp" id="temp"></p>
+      <div class="details">
+        <div class="detail-item">
+          <span class="detail-label">体感温度</span>
+          <span class="detail-value" id="feels-like"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">湿度</span>
+          <span class="detail-value" id="humidity"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">風速</span>
+          <span class="detail-value" id="wind"></span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">最高 / 最低</span>
+          <span class="detail-value" id="temp-range"></span>
+        </div>
+      </div>
+      <p class="updated" id="updated"></p>
+    </div>
+
+    <div id="error-card" class="card error-card" hidden>
+      <p class="error-message" id="error-message"></p>
+    </div>
+
+    <button class="btn-back" onclick="location.href='index.html'">← クイズに戻る</button>
+  </div>
+
+  <script src="weather.js"></script>
+</body>
+</html>
